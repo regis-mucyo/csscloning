@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Lasles VPN</title>
+  </head>
+
+  <body class="m-3">
+    <nav>
+      <!-- Logo -->
+      <section class="flex justify-between">
+        <div class="flex space-x-2 items-center">
+          <img src="/images/logo.png" alt="logo" width="19px" />
+          <p class="font-semibold text-[0.9rem]">Lasles<b>VPN</b></p>
+        </div>
+        <!-- Menu btn -->
+        <button id="menu-btn">
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </section>
+
+      <!-- Lists of menu -->
+      <section id="menu" class="hidden">
+        <div
+          class="mt-4 text-gray-950 text-[0.9rem] flex flex-col bg-red-500/10 text-center rounded-2xl py-2 space-y-2"
+        >
+          <a href="#" class="hover:bg-red-500/70 rounded-2xl">About</a>
+          <a href="#" class="hover:bg-red-500/70 rounded-2xl">Features</a>
+          <a href="#" class="hover:bg-red-500/70 rounded-2xl">Pricing</a>
+          <a href="#" class="hover:bg-red-500/70 rounded-2xl">Testimonials</a>
+          <a href="#" class="hover:bg-red-500/70 rounded-2xl">Help</a>
+        </div>
+      </section>
+      <!-- Buttons -->
+      <div class="text-[0.8rem] flex flex-row gap-3 pt-4 justify-center">
+        <button><b>Sign In</b></button
+        ><button
+          class="hover:bg-red-500/10 cursor-pointer border-[0.05rem] border-red-500 text-red-500 font-semibold p-[0.2rem] px-3 rounded-2xl"
+        >
+          Sign Up
+        </button>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <section>
+      <!-- Text -->
+      <div class="text-sm">
+        <p class="font-semibold">
+          Want anything to be easy with <b>LaslesVPN.</b>
+        </p>
+        <p>
+          Provide a network for all your needs with easyand fun using
+          <b>LaslesVPN</b> discover interesting features from us.
+        </p>
+        <button>Get Started</button>
+      </div>
+      <!-- Image -->
+      <div><img src="/images/person.png" alt="" /></div>
+    </section>
+  </body>
+  <script>
+    const menu = document.getElementById("menu");
+    const menuBtn = document.getElementById("menu-btn");
+    menuBtn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+</html>
